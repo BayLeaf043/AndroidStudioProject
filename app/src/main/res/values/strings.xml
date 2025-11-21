@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">laba12</string>
+    <string name="open_drawer">Відкрити меню</string>
+    <string name="close_drawer">Закрити меню</string>
+</resources>

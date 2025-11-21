@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/navAll"
+            android:title="Всі завдання" />
+        <item
+            android:id="@+id/navCompleted"
+            android:title="Виконані завдання" />
+        <item
+            android:id="@+id/navUncompleted"
+            android:title="Незавершені завдання" />
+        <item
+            android:id="@+id/navWork"
+            android:title="Робота" />
+        <item
+            android:id="@+id/navStudy"
+            android:title="Навчання" />
+        <item
+            android:id="@+id/navPersonal"
+            android:title="Особисте" />
+    </group>
+
+</menu>
